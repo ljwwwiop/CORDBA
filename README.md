@@ -1,37 +1,44 @@
-# CORDBA
-CLIP-Guided Object Restoration for Defense Against 3D Point Cloud Backdoor Attacks
-<br>
+# Cross-Modal Driven Object Restoration for 3D Point Cloud Backdoor Defense
 
-## **Here**
-we have provide preprocessed training data, test data, txt log and checkpoints!!
-<br>
-👍🏻 ✌🏻 [[Cloud Link]](https://cloud.189.cn/t/IbUNNbnquEby) password: eo48，😄✌🏻[[Google Link]](https://drive.google.com/drive/folders/1WWTRvM2JNeAaTORVYsVjgkpwW2F2ddwI)
-<br>
-you can run script demo:
-`source run_defense_irba.sh` and `source run_defense_pcba.sh`
+Official implementation of our [TIFS 2025 paper](https://ieeexplore.ieee.org/abstract/document/11184257).
 
+## Resources
 
-- Our defense framework.
-<p align="center" >
-    <img src="fig/framework4.png" width="920" height="320" />
+We provide preprocessed training and test data, training logs, and pretrained checkpoints.
 
-<br>
+- ☁️ [Tianyi Cloud](https://cloud.189.cn/t/IbUNNbnquEby) (Password: `eo48`)
+- 📦 [Google Drive](https://drive.google.com/drive/folders/1WWTRvM2JNeAaTORVYsVjgkpwW2F2ddwI)
 
-# Cross-Modal Driven Object Restoration for 3D Point Cloud Backdoor Defense - [TIFS 2025](https://ieeexplore.ieee.org/abstract/document/11184257)
+## Quick Start
 
-<img width="1588" height="774" alt="image" src="https://github.com/user-attachments/assets/83532f40-1fa2-47c1-8dc0-c79e207c9b90" />
+Run the following scripts to evaluate our defense against IRBA and PCBA.
 
+```bash
+# IRBA
+source run_defense_irba.sh
 
-## TODO List
+# PCBA
+source run_defense_pcba.sh
+```
 
-<blockquote style="background-color: green; padding: 10px; border-radius: 5px;">
-    
-  - [x] Defense Framework
-  - [ ] CLIP Condition to Guide Diffusion
-  - [ ] ... 
-</blockquote>
+## Framework
 
+<p align="center">
+    <img src="fig/framework4.png" width="920" />
+</p>
 
+## Results
 
-Thanks to 
-[IRBA](https://github.com/KuofengGao/IRBA), [PCBA](https://github.com/zhenxianglance/PCBA) and [PointCRT](https://github.com/CGCL-codes/PointCRT) for their code open-sourcing!💐🌹
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/83532f40-1fa2-47c1-8dc0-c79e207c9b90" width="920" />
+</p>
+
+## TODO
+
+- [x] Release the defense framework
+- [x] Release preprocessed datasets and pretrained checkpoints
+- [ ] Release the CLIP-guided diffusion module
+
+## Acknowledgements
+
+We thank [IRBA](https://github.com/KuofengGao/IRBA), [PCBA](https://github.com/zhenxianglance/PCBA), and [PointCRT](https://github.com/CGCL-codes/PointCRT) for making their code publicly available.
