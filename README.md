@@ -24,12 +24,6 @@ source run_defense_pcba.sh
 ## Framework
 
 <p align="center">
-    <img src="fig/framework4.png" width="920" />
-</p>
-
-## Results
-
-<p align="center">
     <img src="https://github.com/user-attachments/assets/83532f40-1fa2-47c1-8dc0-c79e207c9b90" width="920" />
 </p>
 
